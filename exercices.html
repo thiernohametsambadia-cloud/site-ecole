@@ -1,0 +1,13 @@
+<h2>Exercices interactifs</h2>
+
+<p>5 × 6 = ?</p>
+<input type="number" id="rep">
+<button onclick="verifier()">Vérifier</button>
+
+<script>
+function verifier(){
+  let r = document.getElementById("rep").value;
+  if(r == 30) alert("✅ Bonne réponse");
+  else alert("❌ Faux");
+}
+</script>

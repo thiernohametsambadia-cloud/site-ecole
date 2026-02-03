@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>EduCours – Collège & Lycée</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>EduCours</h1>
+    <p>Cours et exercices corrigés – Collège & Lycée</p>
+  </header>
+
+  <nav>
+    <a href="college.html">Collège</a>
+    <a href="lycee.html">Lycée</a>
+    <a href="exercices.html">Exercices</a>
+  </nav>
+
+  <section>
+    <h2>Bienvenue 👋</h2>
+    <p>Apprends facilement avec des cours clairs et des exercices corrigés.</p>
+  </section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Mathématiques – Collège</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Quiz Mathématiques – 3e</h1>
+
+  <div id="quiz">
+    <div class="question">
+      <p>1. 2 + 3 × 4 = ?</p>
+      <input type="number" class="answer">
+    </div>
+
+    <div class="question">
+      <p>2. La capitale de la France est :</p>
+      <select class="answer">
+        <option value="">--Choisir--</option>
+        <option value="0">Lyon</option>
+        <option value="1">Paris</option>
+        <option value="0">Marseille</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <p>3. Résoudre x : 5x = 25</p>
+      <input type="number" class="answer">
+    </div>
+
+    <button onclick="verifierQuiz()">Valider</button>
+  </div>
+
+  <p id="score"></p>
+
+  <script>
+    function verifierQuiz() {
+      const answers = document.querySelectorAll(".answer");
+      let score = 0;
+
+      // Question 1
+      if(answers[0].value == 14) score++;
+
+      // Question 2
+      if(answers[1].value == "1") score++;
+
+      // Question 3
+      if(answers[2].value == 5) score++;
+
+      // Affichage du score
+      document.getElementById("score").innerHTML = `Votre score : ${score} / 3`;
+
+      // Feedback
+      if(score == 3) alert("🎉 Excellent !");
+      else if(score == 2) alert("👍 Bien joué !");
+      else alert("😅 Recommence pour t'améliorer !");
+    }
+  </script>
+</body>
+</html>
